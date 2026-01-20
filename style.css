@@ -1,0 +1,62 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: Arial;
+    margin: 0;
+}
+
+/* ===== 1. Navigation Bar Alignment ===== */
+
+.navbar {
+    display: flex;
+    /* Enables flexbox layout */
+
+    justify-content: space-between;
+    /* Push logo left & links right */
+
+    align-items: center;
+    /* Vertically center items */
+
+    background: black;
+    color: white;
+    padding: 15px;
+}
+
+/* Navigation links container */
+.nav-links {
+    display: flex;
+    /* Makes list items horizontal */
+
+    gap: 20px;
+    /* Space between menu items */
+
+    list-style: none;
+}
+
+/* ===== 2. Card Section Alignment ===== */
+
+.card-container {
+    display: flex;
+    /* Enables flexbox for cards */
+
+    justify-content: center;
+    /* Center cards horizontally */
+
+    align-items: center;
+    /* Align cards vertically */
+
+    gap: 20px;
+    /* Space between cards */
+
+    flex-wrap: wrap;
+    /* Allows cards to go next line on small screens */
+
+    padding: 20px;
+}
+
+/* Individual card design */
+.card {
+    border: 2px solid black;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+}
